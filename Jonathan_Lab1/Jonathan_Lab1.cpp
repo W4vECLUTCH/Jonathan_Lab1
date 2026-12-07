@@ -8,7 +8,7 @@ int main()
 	std::cout << "Hello from Jonathan Bowman! This is my first Git commit.\n";
 	std::cout << "Git makes collaboration easy!\n";
 	std::cout << "Lab 1 completed on 12/6/2026!\n";
-	std::cout << "Lab 1 completed on 12/6/2026!\n";
+}
 // Debug program: F5 or Debug > Start Debugging menu
 
 // Tips for Getting Started: 
