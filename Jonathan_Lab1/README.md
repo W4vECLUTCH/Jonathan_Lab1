@@ -10,3 +10,4 @@ This is a simple C++ console application created for Git Lab 1.
 
 ## Team Members
 - Jonathan Bowman (Solo)
+- Remote update made on GitHub
