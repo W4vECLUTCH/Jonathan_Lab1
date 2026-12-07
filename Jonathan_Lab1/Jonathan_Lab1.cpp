@@ -6,6 +6,7 @@
 int main()
 {
 	std::cout << "Hello from Jonathan Bowman! This is my first Git commit.\n";
+	std::cout << "Git makes collaboration easy!\n";
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
